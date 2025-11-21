@@ -1,3 +1,4 @@
+#Улучшенная версия, работает быстрее
 FROM golang:1.24 AS builder
 WORKDIR /app
 
